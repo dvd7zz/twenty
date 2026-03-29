@@ -89,3 +89,13 @@ footer {
     font-family: 'Inter';
     font-weight: lighter;
 }
+@media (max-width:1024px)  {
+    .contact {
+        margin-left: 0;
+    }
+        .card {
+        grid-template-columns: 340px;
+        min-width: auto;
+        margin-left: 16px;
+    }
+}
